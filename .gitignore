@@ -1,0 +1,23 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# Generated large media binaries (uncomment if you want to version-control finals)
+# 06-generated-clips/**/*.mp4
+# 07-edited-videos/**/*.mp4
+# 09-published/**/*.mp4
+
+# Temp / cache / OS files
+__pycache__/
+*.py[cod]
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
